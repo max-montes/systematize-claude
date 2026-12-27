@@ -24,4 +24,4 @@ Then ask: "What do I keep repeating? Look through my recent chats."
 - **Usage**: a mining run reads up to 40 conversations, which counts toward your plan's usage. Once a week is plenty.
 - **Status**: new. It passes the Agent Skills format check and was dry-run against made-up chats, but it has not been run in the Claude app yet.
 
-The version for GitHub Copilot is at [max-montes/systematize](https://github.com/max-montes/systematize).
+Other versions: [max-montes/systematize-claude-code](https://github.com/max-montes/systematize-claude-code) for Claude Code, and [max-montes/systematize](https://github.com/max-montes/systematize) for GitHub Copilot.
